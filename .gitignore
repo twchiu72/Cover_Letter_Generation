@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# Keep this file tracked
+!.gitignore
+
+# Allow only the root training notebook
+!phi_3_5_tuning.ipynb
+
+# Allow the data directory and its contents
+!data/
+!data/**
+
+# But exclude generated/locked artifacts
+data/processed_data/
+uv.lock

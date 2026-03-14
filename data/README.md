@@ -4,7 +4,7 @@ This repository contains data processing and augmentation scripts for improving 
 
 ## Problem Statement
 
-The current F1 score plateaus at 0.75-0.77 without overfitting, but the target is ~0.8. Data augmentation can help by:
+Trying to improve the data quality. Data augmentation can help by:
 - Creating more diverse training examples
 - Improving model generalization
 - Handling entity variations better
@@ -199,16 +199,9 @@ python -m spacy download en_core_web_sm
 After augmentation:
 
 1. **Train your model** on the augmented dataset
-2. **Monitor F1 score** - target is 0.80+
-3. **Adjust parameters** if needed:
-   - Increase `samples_per_type` for more data
-   - Modify augmentation types based on what helps most
-   - Experiment with different combinations
+2. **Adjust parameters** 
+3. **Fine-tune further**:
 
-4. **Fine-tune further**:
-   - Add more augmentation types (e.g., job titles, applicant names)
-   - Implement back-translation for paraphrasing
-   - Use synonym replacement for skills
 
 ## License
 
